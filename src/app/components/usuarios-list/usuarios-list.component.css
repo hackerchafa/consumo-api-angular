@@ -1,0 +1,4 @@
+.container { padding: 12px; }
+.spacer { flex: 1 1 auto; }
+.table-wrapper { overflow: auto; }
+.table-controls { display:flex; justify-content: flex-end; margin-bottom: 8px; }
